@@ -1,0 +1,13 @@
+{
+  "name": "marskek-v1",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --experimental-strip-types --test shared/tests/*.test.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
