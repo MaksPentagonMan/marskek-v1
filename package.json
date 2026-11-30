@@ -5,7 +5,8 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "test": "node --experimental-strip-types --test shared/tests/*.test.ts"
+    "test": "node --experimental-strip-types --test shared/tests/*.test.ts",
+    "probe": "node --experimental-strip-types probe/probe.ts"
   },
   "keywords": [],
   "author": "",

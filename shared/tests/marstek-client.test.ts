@@ -1,6 +1,6 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
-import { ALLOWED_METHODS, assertReadOnly } from '../marstek-client.ts'
+import {ALLOWED_METHODS, assertReadOnly, MarstekClient} from '../marstek-client.ts'
 
 
 test('заборонені помилку', () => {
@@ -24,4 +24,11 @@ test('Дозволені методи',() => {
 for (const m of ALLOWED_METHODS) {
     assert.doesNotThrow(() => assertReadOnly(m))
 }
+})
+
+
+test('call() відхиляє забороннений метод', async () => {
+    const c = new MarstekClient(0)
+    await assert.rejects(c.call('127.0.0.1', 'Es.SetMode'), '/whitelist/')
+    c.close()
 })

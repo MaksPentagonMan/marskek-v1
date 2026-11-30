@@ -1,5 +1,4 @@
 import dgram from "node:dgram";
-import {log} from "node:util";
 
 
 export const ALLOWED_METHODS: ReadonlySet<string> = new Set([
