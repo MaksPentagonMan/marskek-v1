@@ -29,6 +29,6 @@ for (const m of ALLOWED_METHODS) {
 
 test('call() відхиляє забороннений метод', async () => {
     const c = new MarstekClient(0)
-    await assert.rejects(c.call('127.0.0.1', 'Es.SetMode'), '/whitelist/')
+    await assert.rejects(c.call('127.0.0.1', 'ES.SetMode'), /whitelist/)
     c.close()
 })
