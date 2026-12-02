@@ -4,3 +4,6 @@ node_modules/
 
 .env
 probe/out/
+
+backend/dist/
+*.tsbuildinfo
