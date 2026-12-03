@@ -18,7 +18,7 @@
   "overrides": [
     {
       "files": ["**/*.test.ts", "**/*.spec.ts"],
-      "rules": {"typescript/no-floating-promises": "off"}
+      "rules": { "typescript/no-floating-promises": "off" }
     }
   ]
 }
