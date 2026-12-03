@@ -29,7 +29,7 @@ test('Дозволені методи', () => {
   }
 });
 
-test('call() відхиляє забороннений метод', async () => {
+test('call() відхиляє заборонений метод', async () => {
   const c = new MarstekClient(0);
   await assert.rejects(c.call('127.0.0.1', 'ES.SetMode'), /whitelist/);
   c.close();

@@ -5,7 +5,9 @@
     "module": "nodenext",
     "moduleResolution": "nodenext",
     "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
     "noEmit": true,
     "strict": true
-  }
+  },
+  "include": ["shared", "probe"]
 }
