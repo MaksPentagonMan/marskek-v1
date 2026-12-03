@@ -5,8 +5,10 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "test": "node --experimental-strip-types --test shared/tests/*.test.ts",
-    "probe": "node --experimental-strip-types probe/probe.ts",
+    "dev": "pnpm -r --parallel dev",
+    "build": "pnpm -r build",
+    "test": "node --test shared/tests/*.test.ts && pnpm -r test",
+    "probe": "node probe/probe.ts",
     "lint": "oxlint --type-aware",
     "format": "prettier --write ."
   },
