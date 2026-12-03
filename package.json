@@ -6,13 +6,18 @@
   "private": true,
   "scripts": {
     "test": "node --experimental-strip-types --test shared/tests/*.test.ts",
-    "probe": "node --experimental-strip-types probe/probe.ts"
+    "probe": "node --experimental-strip-types probe/probe.ts",
+    "lint": "oxlint --type-aware",
+    "format": "prettier --write ."
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@types/node": "^24.0.0"
+    "@types/node": "^24.0.0",
+    "oxlint": "^1.96.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "prettier": "^3.10.1"
   },
   "packageManager": "pnpm@12.25.1+sha512.a6c677d7034d3d79af136f33db33cd6d4133d73fa565a06bd64a8f096d2537dd87a08d68e18ff377771ff51c18e2ec31be03b44670eb19e241890eae3aed016a"
 }
