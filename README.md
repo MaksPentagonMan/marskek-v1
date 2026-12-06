@@ -1,5 +1,10 @@
 # marskek
 
+[![CI](https://github.com/MaksPentagonMan/marskek-v1/actions/workflows/ci.yml/badge.svg)](https://github.com/MaksPentagonMan/marskek-v1/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Node 24](https://img.shields.io/badge/node-24-339933?logo=node.js&logoColor=white)
+![pnpm](https://img.shields.io/badge/pnpm-workspace-F69220?logo=pnpm&logoColor=white)
+
 Локальна панель для зарядної станції **Marstek Venus E Mini**: чи є світло й скільки його нема, заряд, навантаження, температура, скільки ще протягне, історія відключень.
 
 Станція тільки **читається** через її Local API (JSON-RPC по UDP). Клієнт має білий список Get-методів і нічого в станції не змінює.
@@ -45,3 +50,7 @@ pnpm dev                      # бекенд + фронт
 
 - `ping <IP станції>` проходить, а `pnpm probe` дає таймаути — це відома поведінка станції: Local API іноді «замовкає». У застосунку Marstek вимкніть і знову увімкніть **Local API**.
 - `ping` не проходить — станція не в мережі Wi-Fi. Закріпіть за нею IP у роутері (DHCP reservation).
+
+## Застереження
+Неофіційний проєкт, не пов'язаний з Marstek. Працює тільки на читання: клієнт має білий список Get-методів і не надсилає станції жодних команд, що змінюють налаштування. Використовуєте на власний ризик (див. [LICENSE](LICENSE)).
+Це захищає і вас («не видаю себе за Marstek»), і людей («програма нічого не ламає в станції»).
